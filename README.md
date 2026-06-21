@@ -1,4 +1,5 @@
 ## Hi there 👋
+An undergraduate student from the Chinese University of Hong Kong.
 
 <!--
 **leeoph03/leeoph03** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
